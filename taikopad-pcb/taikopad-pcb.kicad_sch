@@ -2128,7 +2128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ScottoKeebs_MCU:Seeed_XIAO_RP2040"
+		(property "Footprint" "KiCad Care Package:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM"
 			(at 154.94 100.33 0)
 			(hide yes)
 			(show_name no)
