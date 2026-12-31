@@ -714,7 +714,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 97.79) (xy 195.58 97.79)
+			(xy 193.04 97.79) (xy 201.93 97.79)
 		)
 		(stroke
 			(width 0)
@@ -723,7 +723,7 @@
 		(uuid "d47a963f-ec65-4079-9673-0a174dcc6b56")
 	)
 	(label "SW4"
-		(at 152.4 100.33 180)
+		(at 152.4 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -731,6 +731,16 @@
 			(justify right bottom)
 		)
 		(uuid "227798c4-9484-482c-93b3-9b778a98fa92")
+	)
+	(label "SW9"
+		(at 119.38 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "27656d17-1fd9-4620-806a-f0975b529345")
 	)
 	(label "SW1"
 		(at 152.4 110.49 180)
@@ -742,8 +752,18 @@
 		)
 		(uuid "33fb5739-707c-4b65-a78a-4eee6b4d03dd")
 	)
+	(label "SW8"
+		(at 119.38 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "372f36b2-4997-443e-a630-de5ffb1d5830")
+	)
 	(label "SW5"
-		(at 152.4 97.79 180)
+		(at 152.4 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -763,7 +783,7 @@
 		(uuid "4f10d2f0-dc4e-4769-b57a-3d5c3b673cca")
 	)
 	(label "SW2"
-		(at 110.49 99.06 180)
+		(at 74.93 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -773,7 +793,7 @@
 		(uuid "5225e0e5-9eb8-4988-8b79-4a34eac9bb7b")
 	)
 	(label "SW6"
-		(at 152.4 102.87 180)
+		(at 152.4 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -792,8 +812,18 @@
 		)
 		(uuid "667595aa-4f2d-41a5-be99-93fdaec98656")
 	)
+	(label "SW7"
+		(at 152.4 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76a5cf4d-8524-4635-be3b-029252dd6a29")
+	)
 	(label "SW6"
-		(at 127 116.84 180)
+		(at 97.79 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -802,8 +832,18 @@
 		)
 		(uuid "7a853eb1-55ae-41af-8bb4-fa439d59bdee")
 	)
+	(label "SW9"
+		(at 193.04 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b4129ce-9a3e-4a82-9768-549c544c4604")
+	)
 	(label "SW4"
-		(at 127 86.36 180)
+		(at 97.79 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -813,7 +853,7 @@
 		(uuid "8b10bada-7eda-405c-90bd-7e25bd441f3f")
 	)
 	(label "SW3"
-		(at 110.49 113.03 180)
+		(at 74.93 113.03 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -823,7 +863,7 @@
 		(uuid "b526bcf0-2aeb-47f1-a5c4-51a164d30c69")
 	)
 	(label "SW5"
-		(at 127 101.6 180)
+		(at 97.79 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -832,8 +872,18 @@
 		)
 		(uuid "b824adf1-ba8f-4311-a7ed-6ef45d0c6f83")
 	)
+	(label "SW7"
+		(at 119.38 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d28b3142-928c-4952-90d3-3daa12493361")
+	)
 	(label "SW1"
-		(at 110.49 85.09 180)
+		(at 74.93 85.09 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -842,9 +892,19 @@
 		)
 		(uuid "d9c8e7a8-b6bf-4f52-825d-36b4f79e66db")
 	)
+	(label "SW8"
+		(at 193.04 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea243848-3b8d-4edd-8a74-ad17ad1e89bd")
+	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 115.57 113.03 0)
+		(at 80.01 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -855,7 +915,7 @@
 		(fields_autoplaced yes)
 		(uuid "055e3e48-8e15-4ddc-942c-02883cbc264c")
 		(property "Reference" "SW3"
-			(at 115.57 105.41 0)
+			(at 80.01 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -865,7 +925,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 115.57 107.95 0)
+			(at 80.01 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -875,7 +935,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 115.57 107.95 0)
+			(at 80.01 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -886,7 +946,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 107.95 0)
+			(at 80.01 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -897,7 +957,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 115.57 113.03 0)
+			(at 80.01 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1000,7 +1060,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 115.57 99.06 0)
+		(at 124.46 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1009,9 +1069,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2237834b-3b55-4a7b-887b-1efee469cf8d")
-		(property "Reference" "SW2"
-			(at 115.57 91.44 0)
+		(uuid "0b72243d-8db0-492d-9e5a-0d03d08ea3a4")
+		(property "Reference" "SW7"
+			(at 124.46 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1021,7 +1081,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 115.57 93.98 0)
+			(at 124.46 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1031,7 +1091,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 115.57 93.98 0)
+			(at 124.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1042,7 +1102,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 93.98 0)
+			(at 124.46 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1053,7 +1113,167 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 115.57 99.06 0)
+			(at 124.46 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "cb9a1064-11f9-4ccd-a573-bce6f9149165")
+		)
+		(pin "1"
+			(uuid "c2d4ae9b-13c3-465d-a342-413a5a6c4809")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 124.46 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "10b57606-747a-4d00-a891-688060cdc5b9")
+		(property "Reference" "SW8"
+			(at 124.46 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 124.46 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 124.46 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 124.46 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "682d779e-12c1-403e-98c6-fe7dc8db01bc")
+		)
+		(pin "1"
+			(uuid "80a1a7af-1d1f-4198-8c5b-d037f81c2693")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 80.01 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2237834b-3b55-4a7b-887b-1efee469cf8d")
+		(property "Reference" "SW2"
+			(at 80.01 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 80.01 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 80.01 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 80.01 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1080,7 +1300,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 132.08 101.6 0)
+		(at 102.87 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1091,7 +1311,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ba93487-0afd-4225-bc15-81f3d8d749bc")
 		(property "Reference" "SW5"
-			(at 132.08 93.98 0)
+			(at 102.87 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1101,7 +1321,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 132.08 96.52 0)
+			(at 102.87 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1111,7 +1331,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
-			(at 132.08 96.52 0)
+			(at 102.87 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1122,7 +1342,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 96.52 0)
+			(at 102.87 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1133,7 +1353,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 132.08 101.6 0)
+			(at 102.87 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1160,7 +1380,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 99.06 0)
+		(at 85.09 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1171,7 +1391,7 @@
 		(fields_autoplaced yes)
 		(uuid "4fd8c48b-caee-4bd7-bddc-0d26d0bdb35f")
 		(property "Reference" "#PWR03"
-			(at 120.65 105.41 0)
+			(at 85.09 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1182,7 +1402,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 104.14 0)
+			(at 85.09 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1192,7 +1412,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 99.06 0)
+			(at 85.09 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1203,7 +1423,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 99.06 0)
+			(at 85.09 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1214,7 +1434,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 99.06 0)
+			(at 85.09 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1238,7 +1458,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 120.65 85.09 0)
+		(at 85.09 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1249,7 +1469,7 @@
 		(fields_autoplaced yes)
 		(uuid "6441ea56-0319-4234-8e5b-5a72591cac9c")
 		(property "Reference" "#PWR01"
-			(at 120.65 91.44 0)
+			(at 85.09 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1260,7 +1480,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 90.17 0)
+			(at 85.09 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1270,7 +1490,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 120.65 85.09 0)
+			(at 85.09 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1281,7 +1501,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 85.09 0)
+			(at 85.09 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1292,7 +1512,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 85.09 0)
+			(at 85.09 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1309,6 +1529,84 @@
 			(project "taikopad-pcb"
 				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a7f738e-9342-4812-9b85-958760b7def7")
+		(property "Reference" "#PWR010"
+			(at 129.54 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8db3bffd-0226-46c5-87b5-0a0e1ab24639")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -1391,8 +1689,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 120.65 113.03 0)
+		(lib_id "Switch:SW_Push")
+		(at 124.46 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1401,10 +1699,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "83a4968b-256c-4af0-9cae-78970220ca7e")
-		(property "Reference" "#PWR05"
-			(at 120.65 119.38 0)
-			(hide yes)
+		(uuid "81f43567-e01e-4535-97a0-0e6fe9461e76")
+		(property "Reference" "SW9"
+			(at 124.46 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1413,8 +1710,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 120.65 118.11 0)
+		(property "Value" "SW_Push"
+			(at 124.46 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1423,8 +1720,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 120.65 113.03 0)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
+			(at 124.46 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1435,7 +1732,88 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 120.65 113.03 0)
+			(at 124.46 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 124.46 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "358b4275-6935-441a-a8f8-e04d5336ab38")
+		)
+		(pin "1"
+			(uuid "b332d15e-72ed-48c1-be58-0640b5384ae8")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "83a4968b-256c-4af0-9cae-78970220ca7e")
+		(property "Reference" "#PWR05"
+			(at 85.09 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1446,7 +1824,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 120.65 113.03 0)
+			(at 85.09 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1848,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 86.36 0)
+		(at 107.95 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1481,7 +1859,7 @@
 		(fields_autoplaced yes)
 		(uuid "a270725c-4b03-4f46-902a-a4368015968f")
 		(property "Reference" "#PWR02"
-			(at 137.16 92.71 0)
+			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1492,7 +1870,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 91.44 0)
+			(at 107.95 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1502,7 +1880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 86.36 0)
+			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1513,7 +1891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 86.36 0)
+			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1524,7 +1902,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 86.36 0)
+			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1547,8 +1925,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 132.08 116.84 0)
+		(lib_id "power:GND")
+		(at 129.54 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1557,9 +1935,10 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bb41ee50-59ad-4517-894d-75bb88db444a")
-		(property "Reference" "SW6"
-			(at 132.08 109.22 0)
+		(uuid "a451fd78-6cd2-48d8-b21e-cefd77042a5b")
+		(property "Reference" "#PWR08"
+			(at 129.54 91.44 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1568,8 +1947,8 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
-			(at 132.08 111.76 0)
+		(property "Value" "GND"
+			(at 129.54 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1578,8 +1957,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
-			(at 132.08 111.76 0)
+		(property "Footprint" ""
+			(at 129.54 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1590,7 +1969,162 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 111.76 0)
+			(at 129.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1d25bed-df6b-4d17-9038-1d6829615736")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b8799763-30ca-4a72-bdd1-b6d9be18f9d1")
+		(property "Reference" "#PWR09"
+			(at 129.54 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a7604f5-2fd7-471c-8359-0b3eeafda16c")
+		)
+		(instances
+			(project "taikopad-pcb"
+				(path "/c24ba5fb-6ccc-4713-a5e6-1de2ebcd6d7a"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 102.87 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb41ee50-59ad-4517-894d-75bb88db444a")
+		(property "Reference" "SW6"
+			(at 102.87 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 102.87 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
+			(at 102.87 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1601,7 +2135,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 132.08 116.84 0)
+			(at 102.87 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1704,7 +2238,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 101.6 0)
+		(at 107.95 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1715,7 +2249,7 @@
 		(fields_autoplaced yes)
 		(uuid "c80e9de5-4112-492b-9174-214082d04022")
 		(property "Reference" "#PWR04"
-			(at 137.16 107.95 0)
+			(at 107.95 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1726,7 +2260,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 106.68 0)
+			(at 107.95 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1736,7 +2270,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 101.6 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1747,7 +2281,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 101.6 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1758,7 +2292,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 101.6 0)
+			(at 107.95 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1782,7 +2316,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 115.57 85.09 0)
+		(at 80.01 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1793,7 +2327,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0c05e35-ac61-44bd-b009-467443f3f977")
 		(property "Reference" "SW1"
-			(at 115.57 77.47 0)
+			(at 80.01 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1803,7 +2337,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 115.57 80.01 0)
+			(at 80.01 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1813,7 +2347,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_2.00u_PCB"
-			(at 115.57 80.01 0)
+			(at 80.01 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1824,7 +2358,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 80.01 0)
+			(at 80.01 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1835,7 +2369,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 115.57 85.09 0)
+			(at 80.01 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1862,7 +2396,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 195.58 97.79 0)
+		(at 201.93 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1873,7 +2407,7 @@
 		(fields_autoplaced yes)
 		(uuid "d0d8bbe4-bd88-4e35-ac07-93df5c5883ef")
 		(property "Reference" "#PWR07"
-			(at 195.58 104.14 0)
+			(at 201.93 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1884,7 +2418,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.58 102.87 0)
+			(at 201.93 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1894,7 +2428,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 195.58 97.79 0)
+			(at 201.93 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1905,7 +2439,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 195.58 97.79 0)
+			(at 201.93 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1916,7 +2450,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 97.79 0)
+			(at 201.93 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1940,7 +2474,7 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 132.08 86.36 0)
+		(at 102.87 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1951,7 +2485,7 @@
 		(fields_autoplaced yes)
 		(uuid "dafb1ce0-ce77-41c0-8078-79c0584aeab7")
 		(property "Reference" "SW4"
-			(at 132.08 78.74 0)
+			(at 102.87 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1961,7 +2495,7 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 132.08 81.28 0)
+			(at 102.87 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1971,7 +2505,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 132.08 81.28 0)
+			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1982,7 +2516,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 81.28 0)
+			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1993,7 +2527,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 132.08 86.36 0)
+			(at 102.87 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2020,7 +2554,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 116.84 0)
+		(at 107.95 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2031,7 +2565,7 @@
 		(fields_autoplaced yes)
 		(uuid "fab8b85c-91b1-40e1-9ddf-e1bcb817935f")
 		(property "Reference" "#PWR06"
-			(at 137.16 123.19 0)
+			(at 107.95 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2042,7 +2576,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 121.92 0)
+			(at 107.95 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2052,7 +2586,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 116.84 0)
+			(at 107.95 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2063,7 +2597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 116.84 0)
+			(at 107.95 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2074,7 +2608,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 116.84 0)
+			(at 107.95 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
